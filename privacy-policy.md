@@ -1,46 +1,103 @@
-Privacy Policy  
-----------------
+# Privacy Policy
 
-### Introduction  
-Our privacy policy will help you understand what information we collect at MV Go - Mindvalley Go, how MV Go - Mindvalley Go uses it, and what choices you have.
-MV Go - Mindvalley Go built the MV Go - Mindvalley Go app as a free app. This SERVICE is provided by MV Go - Mindvalley Go at no cost and is intended for use as is.
-If you choose to use our Service, then you agree to the collection and use of information in  relation with this policy. The Personal Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.  
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible in our website, unless otherwise  defined in this Privacy Policy.
+## Introduction  
+This Privacy Policy explains what information we collect in the **MV Go – Mindvalley Go** app (“**App**”), how we use it, and what choices you have.  
+MV Go – Mindvalley Go built the App as a free application. By using the App, you agree to the collection and use of information as described here.
 
-### Information Collection and Use  
-For a better experience while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to users name, email address, gender, location, pictures. The information that we request will be retained by us and used as described in this privacy policy.  
-The app does use third party services that may collect information used to identify you. 
+---
 
-### Cookies  
-Cookies are files with small amount of data that is commonly used an anonymous unique identifier. These are sent to your browser from the website that you visit and are stored on your devices’s internal memory.  
+## Information We Collect and How We Use It  
+We may collect the following categories of information to operate and improve the App:
 
-This Services does not uses these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collection information and to improve their services. You have the option  to either accept or refuse these cookies, and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.  
+- **Account / contact details** – such as name or email when you choose to contact us or opt in to features that require them.  
+- **Device data** – such as device model, OS version, app version, performance and crash logs.  
+- **Location data** – used only within the scope necessary to provide specific features.  
 
-### Location Information  
-Some of the services may use location information transmitted from users' mobile phones. We only use this information within the scope necessary for the designated service.  
+The App may include third-party services (e.g., analytics, crash reporting, or media playback) that process data on our behalf.
 
-### Device Information  
-We collect information from your device in some cases. The information will be utilized for the provision of better service and to prevent fraudulent acts. Additionally, such information will not include that which will identify the individual user.  
+---
 
-### Service Providers  
-We may employ third-party companies and individuals due to the following reasons:  
-* To facilitate our Service;
-* To provide the Service on our behalf;
-* To perform Service-related services; or
-* To assist us in analyzing how our Service is used.  
+## Microphone & Audio Recording  
+Some features may request access to your device’s **microphone**.
 
-We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.  
+- **Purpose:** Microphone access is used **solely** to support voice-based or audio features that you explicitly start. It is **not** used for background listening, advertising, or analytics.  
+- **When it happens:** The microphone is accessed **only after you tap** a control that initiates voice input or recording **and after you grant permission**.  
+- **What is collected:** The audio you intentionally provide. Unless stated otherwise, audio is processed **on-device** and/or transmitted **securely** to our servers or trusted processors only to deliver the requested feature.  
+- **Retention:** Audio data and any derived text are retained **only as long as needed** to provide or troubleshoot the feature, then deleted or anonymized.  
+- **Sharing:** We **do not sell or share** audio data except with service providers bound by confidentiality obligations and only to provide the feature.  
+- **Control:** You can **deny or revoke** microphone permission anytime in device settings. The App will still function, but microphone-based features will be disabled.
 
-### Security  
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over  the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.  
+> If the current app version does not use any microphone functionality, this section remains as a disclosure for the declared `RECORD_AUDIO` permission.
 
-### Children’s Privacy  
-This Services do not address anyone under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you  are  a  parent  or  guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.  
+---
 
-### Changes to This Privacy Policy  
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.  
+## Cookies  
+We do not set cookies in the App. However, third-party libraries we use may store identifiers or similar technologies to operate and improve their services.
 
-### Contact Us  
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.  
-Contact Information:  
-Email: classycirclenetwork@gmail.com  
+---
+
+## Security  
+We value your trust in providing personal information and use commercially acceptable means to protect it.  
+However, no method of transmission or storage is 100% secure, and we cannot guarantee absolute security.
+
+---
+
+## Children’s Privacy  
+The App is **not intended for children under 13**.  
+We do not knowingly collect personal information from children under 13.  
+If you believe a child has provided such information, contact us and we will delete it.
+
+---
+
+## Service Providers  
+We may employ third-party companies and individuals to:
+
+- Facilitate our Service  
+- Provide the Service on our behalf  
+- Perform Service-related tasks  
+- Assist us in analyzing App usage  
+
+These third parties may have access to your information **only** to perform tasks on our behalf and are not permitted to use it for other purposes.
+
+---
+
+## Your Choices & Rights  
+- You can deny or revoke optional permissions (like microphone access) in system settings.  
+- You can contact us to access, update, or delete your personal information where applicable.
+
+---
+
+## Android Permissions Disclosure  
+
+The Android version of the App may request the following permissions:
+
+| Permission | Purpose |
+|-------------|----------|
+| **RECORD_AUDIO** | Enables microphone access for voice or audio features you initiate. Optional and revocable. |
+| **FOREGROUND_SERVICE_MEDIA_PLAYBACK** | Allows continuous playback with a foreground notification. |
+| **WAKE_LOCK** | Prevents the device from sleeping during active playback. |
+| **INTERNET** | Required to stream content, load resources, and send diagnostics. |
+| **POST_NOTIFICATIONS** *(Android 13+)* | Allows playback notifications; users can disable these anytime. |
+
+---
+
+## Data Safety Summary (for Google Play)
+
+- **Collected data:**  
+  - If audio is uploaded or processed in the cloud → declare **Audio (voice or sound recordings)**.  
+  - If processed only on-device → mark as **collected but not shared**, processed **ephemerally/on-device**.
+- **Sharing:** No sharing with third parties except service providers under contract.
+- **Purpose:** App functionality, analytics, crash logs (as applicable).
+- **Permissions:** All sensitive permissions (e.g., microphone) are **optional**.
+
+---
+
+## Changes to This Privacy Policy  
+We may update this Privacy Policy from time to time.  
+
+---
+
+## Contact Us  
+If you have questions or suggestions about this Privacy Policy, contact us:
+
+**Email:** [classycirclenetwork@gmail.com](mailto:classycirclenetwork@gmail.com)
